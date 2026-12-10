@@ -1,5 +1,7 @@
 # Speed Dating Match Prediction – Machine Learning
 
+[View Full Interactive Report](https://adrian628562.github.io/speed-dating-machine-learning/projekt.html)
+
 ## Project Overview
 
 This project explores the use of machine learning algorithms to predict mutual matches between participants in speed-dating events.
